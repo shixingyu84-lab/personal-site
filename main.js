@@ -53,7 +53,7 @@
         return `<a class="${cls}" href="${esc(c.href)}">${esc(c.label)}</a>`;
       })
       .join("");
-    const badge = site.hero.badge || "学生 · 作品集 · 博客 · 合作";
+    const badge = site.hero.badge || "研究生 · 作品集 · 博客 · 合作";
     el.innerHTML = `
       <p class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>${esc(badge)}</p>
       <h1 class="hero-tagline">${esc(site.hero.tagline)}</h1>
@@ -296,6 +296,29 @@
     });
   }
 
+  function initReveal() {
+    const hero = document.getElementById("hero");
+    if (hero) hero.classList.add("is-visible");
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      $all(".fx-reveal").forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add("is-visible");
+        });
+      },
+      { threshold: 0.07, rootMargin: "0px 0px -36px 0px" }
+    );
+
+    $all(".fx-reveal").forEach((el) => {
+      if (el.id !== "hero") io.observe(el);
+    });
+  }
+
   applyMetaAndBrand();
   buildNav();
   buildHero();
@@ -307,4 +330,5 @@
   buildContact();
   buildFooter();
   initNavScroll();
+  initReveal();
 })();
