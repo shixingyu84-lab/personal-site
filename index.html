@@ -14,6 +14,15 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="fx-backdrop" aria-hidden="true">
+      <div class="fx-tech-bg"></div>
+      <div class="fx-gradient"></div>
+      <div class="fx-grid-floor"></div>
+      <div class="fx-orb fx-orb--1"></div>
+      <div class="fx-orb fx-orb--2"></div>
+      <div class="fx-orb fx-orb--3"></div>
+      <div class="fx-scanline"></div>
+    </div>
     <a class="skip-link" href="#main">跳到主要内容</a>
 
     <header class="site-header" id="site-header">
@@ -49,7 +58,7 @@
     </div>
 
     <main id="main">
-      <section id="hero" class="hero container" aria-label="首页介绍">
+      <section id="hero" class="hero container fx-reveal" aria-label="首页介绍">
         <div class="hero-grid">
           <div id="hero-col-text"></div>
           <div class="hero-panel" aria-hidden="false">
@@ -74,7 +83,7 @@
         </div>
       </section>
 
-      <section id="about" class="section container" aria-labelledby="about-title">
+      <section id="about" class="section container fx-reveal" aria-labelledby="about-title">
         <div class="section-head">
           <p class="section-kicker">About</p>
           <h2 class="section-title" id="about-title"></h2>
@@ -83,7 +92,7 @@
         <div class="about-grid" id="about-grid"></div>
       </section>
 
-      <section id="projects" class="section container" aria-labelledby="projects-title">
+      <section id="projects" class="section container fx-reveal" aria-labelledby="projects-title">
         <div class="section-head">
           <p class="section-kicker">Work</p>
           <h2 class="section-title" id="projects-title"></h2>
@@ -92,7 +101,7 @@
         <div class="project-grid" id="project-grid"></div>
       </section>
 
-      <section id="blog" class="section container" aria-labelledby="blog-title">
+      <section id="blog" class="section container fx-reveal" aria-labelledby="blog-title">
         <div class="section-head">
           <p class="section-kicker">Writing</p>
           <h2 class="section-title" id="blog-title"></h2>
@@ -101,7 +110,7 @@
         <div class="blog-list" id="blog-list"></div>
       </section>
 
-      <section id="resume" class="section container" aria-labelledby="resume-title">
+      <section id="resume" class="section container fx-reveal" aria-labelledby="resume-title">
         <div class="section-head">
           <p class="section-kicker">Resume</p>
           <h2 class="section-title" id="resume-title"></h2>
@@ -110,7 +119,7 @@
         <div id="resume-body"></div>
       </section>
 
-      <section id="contact" class="section container" aria-labelledby="contact-title">
+      <section id="contact" class="section container fx-reveal" aria-labelledby="contact-title">
         <div class="section-head">
           <p class="section-kicker">Contact</p>
           <h2 class="section-title" id="contact-title"></h2>
@@ -120,7 +129,7 @@
       </section>
     </main>
 
-    <footer class="footer">
+    <footer class="footer fx-reveal">
       <div class="container">
         <p id="footer-text"></p>
       </div>
