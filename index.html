@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" id="meta-desc" />
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span id="brand-name">施星宇</span>
+        </a>
+        <nav class="nav-desktop" aria-label="主导航">
+          <ul id="nav-list"></ul>
+        </nav>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+          aria-label="打开菜单"
+        >
+          <span class="nav-toggle-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-drawer" id="nav-drawer">
+      <nav aria-label="移动端导航">
+        <ul id="nav-list-mobile"></ul>
+      </nav>
+    </div>
+
+    <main id="main">
+      <section id="hero" class="hero container" aria-label="首页介绍">
+        <div class="hero-grid">
+          <div id="hero-col-text"></div>
+          <div class="hero-panel" aria-hidden="false">
+            <div class="hero-panel-inner">
+              <p class="panel-label">Focus</p>
+              <div class="panel-stat">
+                <div class="stat">
+                  <strong>专业</strong>
+                  <span>结构清晰 · 可维护</span>
+                </div>
+                <div class="stat">
+                  <strong>可信</strong>
+                  <span>诚实沟通 · 可核对交付</span>
+                </div>
+                <div class="stat">
+                  <strong>协作</strong>
+                  <span>文档与进度透明</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container" aria-labelledby="about-title">
+        <div class="section-head">
+          <p class="section-kicker">About</p>
+          <h2 class="section-title" id="about-title"></h2>
+          <p class="section-desc" id="about-desc"></p>
+        </div>
+        <div class="about-grid" id="about-grid"></div>
+      </section>
+
+      <section id="projects" class="section container" aria-labelledby="projects-title">
+        <div class="section-head">
+          <p class="section-kicker">Work</p>
+          <h2 class="section-title" id="projects-title"></h2>
+          <p class="section-desc" id="projects-desc"></p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section id="blog" class="section container" aria-labelledby="blog-title">
+        <div class="section-head">
+          <p class="section-kicker">Writing</p>
+          <h2 class="section-title" id="blog-title"></h2>
+          <p class="section-desc" id="blog-desc"></p>
+        </div>
+        <div class="blog-list" id="blog-list"></div>
+      </section>
+
+      <section id="resume" class="section container" aria-labelledby="resume-title">
+        <div class="section-head">
+          <p class="section-kicker">Resume</p>
+          <h2 class="section-title" id="resume-title"></h2>
+          <p class="section-desc" id="resume-desc"></p>
+        </div>
+        <div id="resume-body"></div>
+      </section>
+
+      <section id="contact" class="section container" aria-labelledby="contact-title">
+        <div class="section-head">
+          <p class="section-kicker">Contact</p>
+          <h2 class="section-title" id="contact-title"></h2>
+          <p class="section-desc" id="contact-desc"></p>
+        </div>
+        <div id="contact-body"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p id="footer-text"></p>
+      </div>
+    </footer>
+
+    <script src="content.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
