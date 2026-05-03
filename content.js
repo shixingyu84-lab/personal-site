@@ -21,7 +21,7 @@ window.SITE = {
     badge: "学生 · 作品集 · 博客 · 合作",
     tagline: "用清晰的技术表达，把想法做成可靠的东西。",
     lead:
-      "我是施星宇，一名学生。这里是我的作品集、博客与简历入口——面向招聘方与同行，也欢迎朋友随便看看。",
+      "我是施星宇，一名研究生。这里是我的作品集、博客与简历入口——面向招聘方与同行，也欢迎朋友随便看看。",
     ctas: [
       { href: "#projects", label: "查看作品", primary: true },
       { href: "#contact", label: "联系我", primary: false },
